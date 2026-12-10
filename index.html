@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="병원 공용 태블릿과 직원 개인 기기에 Hypercore Time Android 시연판을 설치하세요.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Hypercore Time · 앱 다운로드</title>
+  <link rel="icon" href="./brand.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">본문으로 이동</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="Hypercore Time 다운로드 홈"><img src="./brand.png" alt="" width="45" height="45"><span>Hypercore Time</span></a>
+      <a class="admin-link" href="https://redpain01-dev.github.io/hypercore-time-admin-preview/">관리자 웹 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <span class="edition"><i aria-hidden="true"></i> 병원용 1차 시연판</span>
+        <h1 id="hero-heading">공용 태블릿에<br>Hypercore Time 설치</h1>
+        <p>가상 병원의 출퇴근 화면과 현장 관리자 승인 절차를 태블릿에서 직접 살펴보세요.</p>
+        <a class="action primary" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.11.1/hypercore-time-kiosk-demo.apk" download="hypercore-time-kiosk-demo.apk">태블릿 APK 다운로드 <span class="arrow" aria-hidden="true">↓</span></a>
+        <div class="hero-meta">Android 7.0 이상 · ARM64 · v0.2.0 · 40.4 MB</div>
+      </div>
+      <figure class="device" aria-label="공용 태블릿 시연 화면">
+        <img src="./tablet.png" alt="가상 바다의원 태블릿의 출근, 퇴근, 휴게 시작, 휴게 종료 선택 화면" width="1260" height="787">
+      </figure>
+    </section>
+
+    <section class="apps" aria-labelledby="apps-heading">
+      <h2 id="apps-heading">기기별 추가 다운로드</h2>
+      <div class="card-grid">
+        <article class="card employee">
+          <div class="card-head"><div class="icon-box" aria-hidden="true"><i class="phone"></i></div><span>직원용 · 시연판</span></div>
+          <h3>직원 개인 앱</h3>
+          <p>가상 직원의 출퇴근 시각, 휴게 시간, 날짜별 근태 기록을 개인 휴대전화에서 조회합니다.</p>
+          <div class="card-bottom"><span class="file-meta">Android 7.0 이상 · ARM64<br>v0.2.0 · 40.2 MB</span>
+          <a class="action secondary" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.11.1/hypercore-time-employee-demo.apk" download="hypercore-time-employee-demo.apk">직원 APK 다운로드 <span class="arrow" aria-hidden="true">↓</span></a></div>
+        </article>
+        <article class="card lab">
+          <div class="card-head"><div class="icon-box" aria-hidden="true"><i class="focus"></i></div><span>현장 시험 담당자용</span></div>
+          <h3>얼굴인식 시험 앱</h3>
+          <p>전면 카메라로 얼굴 식별과 위조 감지를 시험합니다. 현장 사용 권리가 확인된 모델 3개를 별도로 설치해야 시험을 시작할 수 있습니다.</p>
+          <div class="card-bottom"><span class="file-meta">Android 8.0 이상 · ARM64<br>v0.1-lab · 25.9 MB</span>
+          <a class="action secondary" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.11.1/hypercore-time-face-lab.apk" download="hypercore-time-face-lab.apk">시험 APK 다운로드 <span class="arrow" aria-hidden="true">↓</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="help" aria-labelledby="help-heading">
+      <h2 id="help-heading">설치 안내</h2>
+      <details open>
+        <summary>Android 태블릿에 설치하기</summary>
+        <ol><li>병원 태블릿의 브라우저에서 이 페이지를 열고 <strong>태블릿 APK 다운로드</strong>를 누릅니다.</li><li>다운로드 알림이나 <strong>파일 → 다운로드</strong>에서 받은 APK를 열고 <strong>설치</strong>를 누릅니다. 기기가 요청하면 이 파일을 연 앱의 설치 권한을 확인하세요. 병원 관리 기기에서 설치가 차단되면 기기 관리자에게 요청하세요.</li><li>설치 후 <strong>Hypercore Time</strong>을 엽니다. 태블릿 시연판에서 가상 병원의 출퇴근·QR 흐름을 체험할 수 있습니다. 두 시연판은 카메라를 사용하지 않으며 실제 직원 근태를 작성하지 않습니다.</li></ol>
+      </details>
+      <details>
+        <summary>얼굴인식 시험은 어떻게 준비하나요?</summary>
+        <div class="answer"><p>전면 카메라가 달린 ARM64 Android 기기에 얼굴인식 시험 APK를 설치합니다. 시험 담당자가 현장 사용 권리를 확인한 얼굴 검출·식별·위조 감지 모델 3개를 USB 연결과 ADB로 별도 공급합니다. APK에 모델 파일은 포함되어 있지 않습니다.</p><p>모델을 준비한 뒤 동의한 두 시험 참여자를 A와 B로 임시 등록합니다. 얼굴과 특징값은 태블릿 밖으로 전송되지 않으며 시험 앱은 실제 직원의 근태를 작성하지 않습니다.</p></div>
+      </details>
+      <details>
+        <summary>iPad에서도 다운로드할 수 있나요?</summary>
+        <div class="answer"><p>이번 웹 배포에서 제공하는 설치 파일은 Android용 APK입니다. iPad 현장 시험 앱은 기기 설치용 개발 서명과 모델 준비가 남아 있습니다.</p></div>
+      </details>
+      <details>
+        <summary>다운로드 파일 확인하기</summary>
+        <div class="answer"><p>설치 담당자는 APK 파일의 SHA-256 값을 대조할 수 있습니다.</p><dl class="digests"><dt>태블릿 시연판</dt><dd><code>d8ea46d01d176677ee7c8163fd5013575e3e90c85f01c6211cfa4c8d14a3efdd</code></dd><dt>직원 시연판</dt><dd><code>98994faaee54c2b261357a71dc7ba149ddfca4ca82dd2c3a946e4aea848ced98</code></dd><dt>얼굴인식 시험판</dt><dd><code>f9900c7d321f683aea70c2d2dcf86cebabbff9a911ac4961b45fb2e80686955c</code></dd></dl></div>
+      </details>
+    </section>
+  </main>
+  <footer><span>HyperDoctor <span class="footer-slash">/</span> Hypercore Time</span><a href="./open-source-notices.txt">오픈소스 고지</a></footer>
+</body>
+</html>
