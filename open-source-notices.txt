@@ -1,5 +1,5 @@
 Hypercore Time | Android 시험판 제3자 소프트웨어 고지
-공용 태블릿·직원 시연 앱 0.2.0 / 얼굴 시험 앱 0.2-lab
+공용 태블릿·직원 시연 앱 0.2.0 / 얼굴 시험 앱 0.3-lab
 
 APK에 포함된 고지와 함께 제공하는 자료입니다. 사용된 소프트웨어의 저작권은 각 권리자에게 있습니다. 공개 패키지에서 제공한 라이선스 원문을 아래에 실었습니다. 같은 원문이 여러 패키지에 적용되는 경우 해당 패키지를 함께 표시합니다.
 
@@ -79,25 +79,36 @@ whatwg-url-minimum 0.1.2
 Android 실행 라이브러리와 Maven 메타데이터의 라이선스 표기
 
 androidx.activity:activity:1.8.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.activity:activity:1.9.3 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.annotation:annotation:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.annotation:annotation:1.9.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.annotation:annotation-experimental:1.4.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.annotation:annotation-jvm:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.annotation:annotation-jvm:1.9.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.appcompat:appcompat:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.appcompat:appcompat:1.7.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.appcompat:appcompat-resources:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.appcompat:appcompat-resources:1.7.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.arch.core:core-common:2.2.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.arch.core:core-runtime:2.2.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.autofill:autofill:1.3.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.camera:camera-camera2:1.4.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera:camera-camera2:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera:camera-camera2-pipe:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.camera:camera-core:1.4.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt | BSD License https://chromium.googlesource.com/libyuv/libyuv/+/refs/heads/main/README.chromium
 androidx.camera:camera-core:1.6.0 — BSD-3-Clause https://opensource.org/licenses/BSD-3-Clause | The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera:camera-extensions:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.camera:camera-lifecycle:1.4.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera:camera-lifecycle:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera:camera-mlkit-vision:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.camera:camera-video:1.4.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera:camera-video:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.camera:camera-view:1.4.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera:camera-view:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera.featurecombinationquery:featurecombinationquery:1.6.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.camera.viewfinder:viewfinder-core:1.5.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.cardview:cardview:1.0.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.collection:collection:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.collection:collection:1.4.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.collection:collection-jvm:1.4.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.concurrent:concurrent-futures:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
@@ -105,19 +116,25 @@ androidx.concurrent:concurrent-futures-ktx:1.1.0 — The Apache Software License
 androidx.constraintlayout:constraintlayout:2.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.constraintlayout:constraintlayout-core:1.0.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.coordinatorlayout:coordinatorlayout:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.core:core:1.13.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.core:core:1.18.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.core:core-backported-fixes:1.0.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.core:core-ktx:1.13.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.core:core-ktx:1.18.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.core:core-splashscreen:1.2.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.core:core-viewtree:1.0.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.cursoradapter:cursoradapter:1.0.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.customview:customview:1.0.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.customview:customview:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.documentfile:documentfile:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.drawerlayout:drawerlayout:1.0.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.drawerlayout:drawerlayout:1.1.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.dynamicanimation:dynamicanimation:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.emoji2:emoji2:1.3.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.emoji2:emoji2-views-helper:1.3.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.exifinterface:exifinterface:1.3.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.exifinterface:exifinterface:1.4.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.fragment:fragment:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.fragment:fragment:1.5.4 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.graphics:graphics-shapes:1.0.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.graphics:graphics-shapes-android:1.0.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
@@ -139,8 +156,10 @@ androidx.resourceinspection:resourceinspection-annotation:1.0.1 — The Apache S
 androidx.savedstate:savedstate:1.2.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.startup:startup-runtime:1.1.1 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.swiperefreshlayout:swiperefreshlayout:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.tracing:tracing:1.2.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.tracing:tracing:1.3.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.tracing:tracing-android:1.3.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+androidx.tracing:tracing-ktx:1.2.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.tracing:tracing-ktx:1.3.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.transition:transition:1.5.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 androidx.vectordrawable:vectordrawable:1.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
@@ -192,7 +211,7 @@ com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 — ML Kit Te
 com.google.android.gms:play-services-tasks:18.2.1 — Android Software Development Kit License https://developer.android.com/studio/terms.html
 com.google.android.material:material:1.13.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 com.google.android.odml:image:1.0.0-beta1 — Android Software Development Kit License https://developer.android.com/studio/terms.html
-com.google.auto.value:auto-value-annotations:1.6.3
+com.google.auto.value:auto-value-annotations:1.6.3 — Apache 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 com.google.code.findbugs:jsr305:3.0.2 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 com.google.code.gson:gson:2.8.6
 com.google.dagger:dagger:2.59 — Apache 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
@@ -203,6 +222,7 @@ com.google.firebase:firebase-encoders:16.1.0 — The Apache Software License, Ve
 com.google.firebase:firebase-encoders-json:17.1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 com.google.guava:failureaccess:1.0.2
 com.google.guava:guava:33.3.1-android
+com.google.guava:listenablefuture:1.0 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava
 com.google.mlkit:barcode-scanning:17.3.0 — ML Kit Terms of Service https://developers.google.com/ml-kit/terms
 com.google.mlkit:barcode-scanning-common:17.0.0 — ML Kit Terms of Service https://developers.google.com/ml-kit/terms
@@ -228,15 +248,23 @@ org.jetbrains:annotations:23.0.0 — The Apache Software License, Version 2.0 ht
 org.jetbrains.kotlin:kotlin-annotations-jvm:1.3.72 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlin:kotlin-bom:1.8.22 — The Apache Software License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlin:kotlin-reflect:2.1.20 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlin:kotlin-stdlib:1.8.22 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlin:kotlin-stdlib:2.2.20 — Apache-2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlin:kotlin-stdlib-common:1.8.22 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.20 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlin:kotlin-stdlib-jdk7:2.1.20 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.20 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlinx:atomicfu:0.28.0 — Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlinx:atomicfu-jvm:0.28.0 — Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2 — Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3 — The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.10.2 — Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.7.3 — The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2 — Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3 — The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
 org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.10.2 — Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
+org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3 — The Apache Software License, Version 2.0 https://www.apache.org/licenses/LICENSE-2.0.txt
 org.jspecify:jspecify:1.0.0 — The Apache License, Version 2.0 http://www.apache.org/licenses/LICENSE-2.0.txt
 org.opencv:opencv:4.12.0 — Apache-2.0 https://github.com/opencv/opencv/blob/master/LICENSE
 
@@ -316,6 +344,7 @@ PERFORMANCE OF THIS SOFTWARE.
 ========================================================================
 
 ADE / LICENSE | OpenCV 4.12.0 / Apache License 2.0 | TBB / LICENSE | com.google.android.datatransport:transport-runtime:2.2.6 / Dagger | com.google.android.gms:play-services-base:18.5.0 / Error Prone | com.google.android.gms:play-services-base:18.5.0 / Guava JDK5 | com.google.android.gms:play-services-base:18.5.0 / Guava JDK7 | com.google.android.gms:play-services-base:18.5.0 / JSpecify | com.google.android.gms:play-services-base:18.5.0 / Kotlin coroutines | com.google.android.gms:play-services-base:18.5.0 / SafeParcelable library | com.google.android.gms:play-services-base:18.5.0 / gsfclient | com.google.android.gms:play-services-base:18.5.0 / kotlinx_atomicfu | com.google.android.gms:play-services-basement:18.10.0 / Error Prone | com.google.android.gms:play-services-basement:18.10.0 / Guava JDK5 | com.google.android.gms:play-services-basement:18.10.0 / Guava JDK7 | com.google.android.gms:play-services-basement:18.10.0 / JSpecify | com.google.android.gms:play-services-basement:18.10.0 / Kotlin coroutines | com.google.android.gms:play-services-basement:18.10.0 / SafeParcelable library | com.google.android.gms:play-services-basement:18.10.0 / gsfclient | com.google.android.gms:play-services-basement:18.10.0 / kotlinx_atomicfu | com.google.android.gms:play-services-code-scanner:16.1.0 / Dagger | com.google.android.gms:play-services-code-scanner:16.1.0 / Error Prone | com.google.android.gms:play-services-code-scanner:16.1.0 / Firebase | com.google.android.gms:play-services-code-scanner:16.1.0 / Google Auto | com.google.android.gms:play-services-code-scanner:16.1.0 / Guava JDK5 | com.google.android.gms:play-services-code-scanner:16.1.0 / Guava JDK7 | com.google.android.gms:play-services-code-scanner:16.1.0 / JSR 250 | com.google.android.gms:play-services-code-scanner:16.1.0 / JSpecify | com.google.android.gms:play-services-code-scanner:16.1.0 / Kotlin coroutines | com.google.android.gms:play-services-code-scanner:16.1.0 / SafeParcelable library | com.google.android.gms:play-services-code-scanner:16.1.0 / gsfclient | com.google.android.gms:play-services-code-scanner:16.1.0 / kotlinx_atomicfu | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / Dagger | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / Error Prone | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / Firebase | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / Google Auto | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / Guava JDK5 | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / Guava JDK7 | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / JSR 250 | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / JSpecify | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / Jakarta Inject | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / Kotlin coroutines | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / SafeParcelable library | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / gsfclient | com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1 / kotlinx_atomicfu | com.google.android.gms:play-services-tasks:18.2.1 / Error Prone | com.google.android.gms:play-services-tasks:18.2.1 / Guava JDK5 | com.google.android.gms:play-services-tasks:18.2.1 / Guava JDK7 | com.google.android.gms:play-services-tasks:18.2.1 / JSpecify | com.google.android.gms:play-services-tasks:18.2.1 / Kotlin coroutines | com.google.android.gms:play-services-tasks:18.2.1 / SafeParcelable library | com.google.android.gms:play-services-tasks:18.2.1 / gsfclient | com.google.android.gms:play-services-tasks:18.2.1 / kotlinx_atomicfu | com.google.android.odml:image:1.0.0-beta1 / Error Prone | com.google.android.odml:image:1.0.0-beta1 / Google Auto | com.google.android.odml:image:1.0.0-beta1 / Guava JDK5 | com.google.android.odml:image:1.0.0-beta1 / Guava JDK7 | com.google.android.odml:image:1.0.0-beta1 / J2ObjC | com.google.android.odml:image:1.0.0-beta1 / JSR 250 | com.google.android.odml:image:1.0.0-beta1 / JSpecify | com.google.mlkit:barcode-scanning-common:17.0.0 / Dagger | com.google.mlkit:barcode-scanning-common:17.0.0 / Error Prone | com.google.mlkit:barcode-scanning-common:17.0.0 / Firebase | com.google.mlkit:barcode-scanning-common:17.0.0 / Google Auto | com.google.mlkit:barcode-scanning-common:17.0.0 / Guava JDK5 | com.google.mlkit:barcode-scanning-common:17.0.0 / Guava JDK7 | com.google.mlkit:barcode-scanning-common:17.0.0 / JSR 250 | com.google.mlkit:barcode-scanning-common:17.0.0 / JSpecify | com.google.mlkit:barcode-scanning-common:17.0.0 / SafeParcelable library | com.google.mlkit:barcode-scanning:17.3.0 / Dagger | com.google.mlkit:barcode-scanning:17.3.0 / Error Prone | com.google.mlkit:barcode-scanning:17.3.0 / Firebase | com.google.mlkit:barcode-scanning:17.3.0 / FlatBuffers | com.google.mlkit:barcode-scanning:17.3.0 / Google Auto | com.google.mlkit:barcode-scanning:17.3.0 / Guava JDK5 | com.google.mlkit:barcode-scanning:17.3.0 / Guava JDK7 | com.google.mlkit:barcode-scanning:17.3.0 / JSR 250 | com.google.mlkit:barcode-scanning:17.3.0 / JSpecify | com.google.mlkit:barcode-scanning:17.3.0 / Jakarta Inject | com.google.mlkit:barcode-scanning:17.3.0 / Kotlin coroutines | com.google.mlkit:barcode-scanning:17.3.0 / Riegeli | com.google.mlkit:barcode-scanning:17.3.0 / SafeParcelable library | com.google.mlkit:barcode-scanning:17.3.0 / gemmlowp | com.google.mlkit:barcode-scanning:17.3.0 / gsfclient | com.google.mlkit:barcode-scanning:17.3.0 / highway | com.google.mlkit:barcode-scanning:17.3.0 / kotlinx_atomicfu | com.google.mlkit:barcode-scanning:17.3.0 / opencl_headers | com.google.mlkit:barcode-scanning:17.3.0 / opencl_icd_loader | com.google.mlkit:barcode-scanning:17.3.0 / program_image_remapper | com.google.mlkit:barcode-scanning:17.3.0 / ruy | com.google.mlkit:common:18.11.0 / Dagger | com.google.mlkit:common:18.11.0 / Error Prone | com.google.mlkit:common:18.11.0 / Firebase | com.google.mlkit:common:18.11.0 / Google Auto | com.google.mlkit:common:18.11.0 / Guava JDK5 | com.google.mlkit:common:18.11.0 / Guava JDK7 | com.google.mlkit:common:18.11.0 / JSR 250 | com.google.mlkit:common:18.11.0 / JSpecify | com.google.mlkit:common:18.11.0 / Jakarta Inject | com.google.mlkit:common:18.11.0 / Kotlin coroutines | com.google.mlkit:common:18.11.0 / SafeParcelable library | com.google.mlkit:common:18.11.0 / gsfclient | com.google.mlkit:common:18.11.0 / kotlinx_atomicfu | com.google.mlkit:vision-common:17.3.0 / Dagger | com.google.mlkit:vision-common:17.3.0 / Error Prone | com.google.mlkit:vision-common:17.3.0 / Firebase | com.google.mlkit:vision-common:17.3.0 / Google Auto | com.google.mlkit:vision-common:17.3.0 / Guava JDK5 | com.google.mlkit:vision-common:17.3.0 / Guava JDK7 | com.google.mlkit:vision-common:17.3.0 / JSR 250 | com.google.mlkit:vision-common:17.3.0 / JSpecify | com.google.mlkit:vision-common:17.3.0 / Kotlin coroutines | com.google.mlkit:vision-common:17.3.0 / SafeParcelable library | com.google.mlkit:vision-common:17.3.0 / kotlinx_atomicfu | com.google.mlkit:vision-interfaces:16.3.0 / Error Prone | com.google.mlkit:vision-interfaces:16.3.0 / Guava JDK5 | com.google.mlkit:vision-interfaces:16.3.0 / Guava JDK7 | com.google.mlkit:vision-interfaces:16.3.0 / JSpecify | com.google.mlkit:vision-interfaces:16.3.0 / Kotlin coroutines | com.google.mlkit:vision-interfaces:16.3.0 / SafeParcelable library | com.google.mlkit:vision-interfaces:16.3.0 / gsfclient | com.google.mlkit:vision-interfaces:16.3.0 / kotlinx_atomicfu | commons-codec:commons-codec:1.10 / LICENSE.txt | commons-io:commons-io:2.6 / LICENSE.txt | jakarta.inject:jakarta.inject-api:2.0.1 / LICENSE.txt | opencv / 3rdparty / flatbuffers / LICENSE.txt
+androidx.camera:camera-camera2:1.4.2 / LICENSE.txt | androidx.camera:camera-core:1.4.2 / LICENSE.txt | androidx.camera:camera-lifecycle:1.4.2 / LICENSE.txt | androidx.camera:camera-video:1.4.2 / LICENSE.txt | androidx.camera:camera-view:1.4.2 / LICENSE.txt
 
 Apache License
                            Version 2.0, January 2004
@@ -16486,7 +16515,7 @@ OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ========================================================================
 
-com.google.mlkit:barcode-scanning:17.3.0 / libyuv
+androidx.camera:camera-core:1.4.2 / libyuv | com.google.mlkit:barcode-scanning:17.3.0 / libyuv
 
 Copyright 2011 The LibYuv Project Authors. All rights reserved.
 
