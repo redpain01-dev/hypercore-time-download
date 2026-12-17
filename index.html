@@ -2,126 +2,168 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
-  <meta name="description" content="Hypercore Time 얼굴인식 시험 앱 하나로 태블릿에서 얼굴 등록, 인식, 위조 감지를 시험하세요. 공용 태블릿과 직원용 근태 시연 앱도 제공합니다.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132f3d">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Hypercore Time 공용 태블릿 앱으로 가상 직원 등록부터 얼굴 확인, 출퇴근 기록의 실시간 반영까지 시험하세요.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Hypercore Time · 앱 다운로드</title>
+  <title>Hypercore Time · 공용 태블릿 앱 연동 시험판</title>
+  <link rel="canonical" href="https://time.hyperdoctor.app/">
   <link rel="icon" href="./brand.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./trial.css">
 </head>
-<body>
+<body class="tablet">
   <a class="skip" href="#content">본문으로 이동</a>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="./" aria-label="Hypercore Time 다운로드 홈"><img src="./brand.png" alt="" width="45" height="45"><span>Hypercore Time</span></a>
-      <a class="admin-link" href="https://time-admin.hyperdoctor.app/">관리자 웹 <span aria-hidden="true">↗</span></a>
+  <header>
+    <div class="wrap row">
+      <a class="brand" href="./" aria-label="Hypercore Time 공용 태블릿 앱 홈"><img width="46" height="46" src="./brand.png" alt="">Hypercore <em>Time</em></a>
+      <nav aria-label="기기별 시험판">
+        <a href="https://time.hyperdoctor.app/" aria-current="page">태블릿 앱</a>
+        <a href="https://time-admin.hyperdoctor.app/" >관리자 앱</a>
+      </nav>
     </div>
   </header>
+  <main id="content" class="wrap" tabindex="-1">
+    <section class="hero" aria-labelledby="title">
+  <div class="pitch">
+    <div class="edition"><span>통합 시험판 · 0.6</span> 태블릿 1대 · 14일</div>
+    <h1 id="title">공용 태블릿 앱</h1>
+    <p>Mac에서 가상 직원을 추가한 뒤 태블릿에서 얼굴을 등록하세요. 출퇴근 기록은 관리자 화면에서 확인할 수 있습니다.</p>
+    <div class="buttons">
+      <a class="button" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.17.3/hypercore-time-kiosk-trial.apk" download="hypercore-time-kiosk-trial.apk">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+        태블릿 시험 APK 다운로드
+      </a>
+      <a class="quiet" href="#join">최초 연결 방법 <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="size">Android 8.0 이상 · ARM64 · 전면 카메라 · 114.4 MB</p>
+  </div>
+  <figure class="screen">
+    <div class="frame"><img src="./tablet.png" width="1260" height="787" alt="출근, 퇴근과 휴게 시작·종료를 선택하는 태블릿 시연 화면"></div>
+    <figcaption>공용 태블릿 화면 예시 · 가상 지점</figcaption>
+  </figure>
+</section>
 
-  <main id="content">
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero-copy">
-        <span class="edition"><i aria-hidden="true"></i> Android · ARM64</span>
-        <h1 id="hero-heading">공용 태블릿에<br>Hypercore Time 설치</h1>
-        <p>얼굴인식 시험 앱에 모델 3개가 모두 들어 있습니다. 화면 안내에 따라 얼굴을 등록하고 인터넷 없이 인식과 위조 감지를 시험하세요.</p>
-        <p><strong>업데이트 전에</strong> 기존 앱에서 필요한 시험 결과를 복사해 두세요. 결과는 버전별로 구분됩니다.</p>
-        <div class="tablet-actions">
-          <div class="choice">
-            <a class="action primary" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.17.2/hypercore-time-face-lab.apk" download="hypercore-time-face-lab.apk">얼굴인식 시험 APK 다운로드 <span class="arrow" aria-hidden="true">↓</span></a>
-            <span class="hero-meta">Android 8.0 이상 · v0.5-lab · 82.0 MB</span>
+    <section aria-labelledby="join-title" id="join">
+      <div class="join-head">
+        <h2 id="join-title">처음 연결하는 방법</h2>
+        <p>Mac과 태블릿을 같은 Wi-Fi에 연결하고 스마트폰에 인증 앱을 준비하세요.</p>
+      </div>
+      <ol class="guide">
+        <li>
+          <div class="guide-label">
+            <span>01</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M1 20h22"/></svg>
+            Mac
           </div>
-          <div class="choice">
-            <a class="action outline" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.17.2/hypercore-time-kiosk-demo.apk" download="hypercore-time-kiosk-demo.apk">태블릿 시연 APK 다운로드 <span class="arrow" aria-hidden="true">↓</span></a>
-            <span class="hero-meta">Android 7.0 이상 · v0.2.0 · 40.4 MB</span>
+          <h3>관리자 계정 만들기</h3>
+          <p>관리자 ID와 12자 이상 비밀번호를 설정하고 Mac의 Wi-Fi 주소를 선택하세요. <strong>스마트폰 인증 앱</strong>에서 첫 번째 QR을 읽고 Mac에 6자리 코드를 입력하세요.</p>
+          <a href="https://time-admin.hyperdoctor.app/">관리자 앱 페이지 <span aria-hidden="true">↗</span></a>
+        </li>
+        <li>
+          <div class="guide-label">
+            <span>02</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M18.5 11v2"/></svg>
+            태블릿
           </div>
+          <h3>기기 연결용 QR 스캔하기</h3>
+          <p>설치 직후 <strong>열기 → 태블릿 연결 QR 스캔</strong>을 누르고 카메라를 허용하세요. Mac의 ‘태블릿 연결’에 뜨는 두 번째 QR을 5분 안에 태블릿으로 읽으세요.</p>
+          <a href="#title">태블릿 앱 다운로드로 이동 <span aria-hidden="true">↗</span></a>
+        </li>
+        <li>
+          <div class="guide-label">
+            <span>03</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 4.5 9.5 8 11 3.5-1.5 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            두 기기
+          </div>
+          <h3>설치 ID 확인하기</h3>
+          <p>두 화면의 <strong>설치 ID 끝 8자리</strong>가 일치할 때만 Mac에서 확인란을 선택하고 <strong>연결 승인</strong>을 누르세요. 태블릿에서 <strong>안내 확인 · 시험 시작</strong>을 선택하세요.</p>
+          <a href="#test">첫 출퇴근 시험하기 <span aria-hidden="true">↓</span></a>
+        </li>
+      </ol>
+    </section>
+    <section id="test" aria-labelledby="test-title">
+      <div class="record">
+        <div>
+          <div class="eyebrow">연결 후 확인</div>
+          <h2 id="test-title">직원 등록부터 <br>첫 출퇴근까지</h2>
+          <p>가상 사번과 가명을 사용하세요. 시험에 동의한 참여자만 얼굴을 등록하세요. 실제 인사·급여 자료로 사용할 수 없습니다.</p>
         </div>
-      </div>
-      <figure class="device" aria-label="공용 태블릿 시연 화면">
-        <img src="./tablet.png" alt="가상 바다의원 태블릿의 출근, 퇴근, 휴게 시작, 휴게 종료 선택 화면" width="1260" height="787">
-        <figcaption>태블릿 시연판 · 가상 병원 출퇴근 화면</figcaption>
-      </figure>
-    </section>
-
-    <section class="apps" aria-labelledby="apps-heading">
-      <h2 id="apps-heading">앱 사용 안내</h2>
-      <div class="card-grid">
-        <article class="card lab">
-          <div class="card-head"><div class="icon-box" aria-hidden="true"><i class="focus"></i></div><span>공용 태블릿 · 얼굴인식 시험판</span></div>
-          <h3>내 얼굴로 인식 시험하기</h3>
-          <ol>
-            <li>시험 참여에 동의하고 <strong>카메라 시작</strong>을 누른 뒤 카메라 사용을 허용하세요.</li>
-            <li>한 사람만 화면에 보이면 <strong>내 얼굴 등록</strong>을 누르세요. 진행 막대를 보며 화면 안내에 따라 고개를 움직이고 두 눈을 깜박이세요.</li>
-            <li><strong>얼굴 등록 완료</strong>가 뜨면 <strong>시험 조건</strong>을 선택하고 <strong>인식 시험</strong>을 누르세요. 본인 얼굴과 일치하면 <strong>얼굴 인식 완료</strong>가 표시됩니다.</li>
-            <li>시험이 끝나면 <strong>시험 종료 및 얼굴 삭제</strong>를 누른 뒤 <strong>시험 결과 복사</strong>를 누르세요.</li>
-          </ol>
-          <p class="session">시험 전용 앱입니다. 등록한 얼굴 특징은 이번 시험 동안만 기기 메모리에 보관합니다. 실제 근태는 기록되지 않습니다.</p>
-        </article>
-        <article class="card employee">
-          <div class="card-head"><div class="icon-box" aria-hidden="true"><i class="phone"></i></div><span>직원용 · 시연판</span></div>
-          <h3>직원 개인 앱</h3>
-          <p>가상 직원의 출퇴근 시각, 휴게 시간, 날짜별 근태 기록을 개인 휴대전화에서 조회합니다.</p>
-          <div class="card-bottom"><span class="file-meta">Android 7.0 이상 · ARM64<br>v0.2.0 · 40.2 MB</span>
-          <a class="action secondary" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.17.2/hypercore-time-employee-demo.apk" download="hypercore-time-employee-demo.apk">직원 APK 다운로드 <span class="arrow" aria-hidden="true">↓</span></a></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="help" aria-labelledby="help-heading">
-      <h2 id="help-heading">설치와 시험 안내</h2>
-      <details open>
-        <summary>Android 태블릿에 설치하기</summary>
-        <ol>
-          <li>카메라로 시험하려면 <strong>얼굴인식 시험 APK 다운로드</strong>를 누르세요. 이 파일 하나만 설치하면 됩니다. 가상 병원의 출퇴근·QR 화면은 <strong>태블릿 시연 APK 다운로드</strong>에서 체험할 수 있습니다.</li>
-          <li>기존 앱에서 보관할 결과가 있으면 먼저 <strong>시험 결과 복사</strong>를 눌러 필요한 곳에 붙여넣으세요. 업데이트하면 이전 버전의 결과는 새 앱에 표시되지 않습니다.</li>
-          <li>다운로드 알림이나 <strong>파일 → 다운로드</strong>에서 APK를 열고 <strong>설치</strong>를 누르세요. 이전에 이 사이트에서 얼굴인식 시험 앱을 설치했다면 <strong>업데이트</strong>를 선택하세요.</li>
-          <li>설치 권한을 요청하면 다운로드에 사용한 브라우저의 권한을 확인하세요. 병원 관리 기기에서 설치가 차단되면 기기 관리자에게 요청하세요.</li>
+        <ol class="flow">
+          <li><strong>Mac · 가상 직원 등록</strong>‘직원 관리 열기’에서 로그인하고 ‘직원 등록’을 누르세요. 가상 직원 정보와 얼굴 등록 동의 여부를 입력한 뒤 비밀번호와 새 6자리 코드로 저장하세요. ‘명부 반영 완료’를 확인하세요.</li>
+          <li><strong>태블릿 · 얼굴 등록</strong>오른쪽 아래 ‘관리자 모드 → 사번으로 직원 확인’에서 사번과 관리자 인증 정보를 입력하세요. 현장에서 본인과 동의를 확인한 뒤 확인란을 선택하고 ‘7단계 얼굴 등록 시작’을 누르세요.</li>
+          <li><strong>두 기기 · 실시간 반영 확인</strong>태블릿에서 ‘출근 → 얼굴 확인 시작’을 누르세요. Mac의 ‘출퇴근 기록’에 같은 사번과 기록 시각이 뜨면 퇴근도 시험하세요.</li>
         </ol>
-      </details>
-      <details open>
-        <summary>얼굴 등록 7단계 따라 하기</summary>
-        <div class="answer">
-          <p><strong>1단계 · 정면</strong> 얼굴을 원 안에 맞추고 두 눈을 뜬 채 전면 카메라를 보세요.</p>
-          <p><strong>2~5단계 · 고개 움직이기</strong> 위·아래·왼쪽·오른쪽이 무작위 순서로 한 번씩 나옵니다. 화살표 방향으로 고개를 살짝 움직이고 다음 안내가 뜰 때까지 잠시 멈추세요.</p>
-          <p><strong>6단계 · 눈 깜박임</strong> 정면으로 돌아와 두 눈을 뜨세요. 안내가 나오면 두 눈을 천천히 감았다가 다시 뜨세요.</p>
-          <p><strong>7단계 · 최종 확인</strong> 정면을 유지하세요. 앱이 얼굴과 위조 여부를 3회 확인합니다. <strong>얼굴 등록 완료</strong>가 표시되면 인식 시험을 시작할 수 있습니다.</p>
-          <p>처음부터 다시 하려면 <strong>등록 취소</strong>를 누르세요. 취소하거나 시간이 초과되면 해당 참여자의 등록 버튼을 다시 누르세요. 인식 중에는 <strong>인식 취소</strong>를 누른 뒤 다시 시험할 수 있습니다.</p>
-          <p>고개 방향과 눈 깜박임은 앱에 내장된 동작 감지 기능으로 확인합니다. 등록과 인식, 위조 감지 모두 네트워크 연결 없이 태블릿에서 처리됩니다.</p>
+      </div>
+    </section>
+    <section id="help" aria-labelledby="help-title">
+      <h2 id="help-title">설치와 연결 도움말</h2>
+      <details id="mac">
+        <summary>Mac에서 관리자 앱이 열리지 않아요.</summary>
+        <div>
+          <p>같은 Mac에서 관리자 프로그램이 실행 중일 때만 ‘관리자 앱 열기’가 작동합니다. 프로그램을 종료했다면 <strong>Hypercore-Time.command</strong>를 다시 실행하세요. 시험 중에는 실행 창을 열어 두세요.</p>
+          <p>처음 사용한다면 <a href="https://time-admin.hyperdoctor.app/">관리자 앱 페이지</a>에서 ZIP을 받고 압축을 푼 뒤 <strong>Hypercore-Time.command</strong>를 실행하세요. Node.js 24와 macOS 기본 OpenSSL이 필요합니다. Mac의 보안 정책으로 실행이 차단되면 기기 관리자에게 문의하세요.</p>
         </div>
       </details>
       <details>
-        <summary>시험 결과와 오류 코드를 한 번에 복사하려면?</summary>
-        <div class="answer">
-          <p><strong>시험 결과 복사</strong>를 누르면 얼굴 등록 결과, 조건별 인식·위조 감지 판정, 오류 코드, 소요 시간, 기종과 Android 버전이 텍스트로 복사됩니다.</p>
-          <p>이름, 얼굴 사진, 얼굴 특징값은 포함되지 않습니다. 앱이 결과를 자동으로 전송하지 않으므로 문의 중인 대화창에 붙여넣고 내용을 확인한 뒤 보내세요.</p>
-          <p>공용 태블릿에서는 전송 후 앱의 <strong>결과 지우기</strong>를 누르고, 클립보드 기록에 남아 있는 복사본도 삭제하세요.</p>
+        <summary>태블릿에 어떤 앱을 설치해야 하나요?</summary>
+        <div>
+          <p>태블릿의 <a href="https://time.hyperdoctor.app/">다운로드 페이지</a>에서 <strong>태블릿 시험 APK 다운로드</strong>를 누르세요. 다운로드 알림이나 파일 → 다운로드에서 APK를 열고 설치를 선택하세요. 기기 정책으로 설치가 차단되면 기기 관리자에게 문의하세요.</p>
+          <p>앱 이름과 아이콘이 같아 설치 직후 <strong>열기</strong>를 누르는 것이 가장 쉽습니다. 화면에서 <strong>통합 시험판 · 0.6</strong> 표시를 확인하세요. 얼굴 시험 앱 0.5-lab과 시연판은 별도로 유지되며 관리자 앱에 연결되지 않습니다. 기존 시험 앱에 등록한 얼굴은 가져오지 않습니다.</p>
         </div>
       </details>
       <details>
-        <summary>얼굴 등록 중 카메라가 꺼지면 어떻게 하나요?</summary>
-        <div class="answer">
-          <p>앱 상단의 버전이 0.5-lab인지 확인하세요. 이전 버전이면 필요한 시험 결과를 복사한 뒤 위의 얼굴인식 시험 APK를 받아 <strong>업데이트</strong>를 선택하세요. 모델은 따로 설치할 필요가 없습니다.</p>
-          <p>잠깐 끊기면 앱이 전면 카메라에 한 번 다시 연결합니다. 영상이 돌아오면 등록 버튼을 다시 누르세요. 다른 화면으로 전환한 경우에는 임시 등록 정보가 지워지므로 동의 후 시험을 다시 시작하세요.</p>
-          <p>카메라가 계속 꺼져 있으면 태블릿의 카메라 액세스와 앱 권한을 확인하고 다른 카메라 앱을 닫으세요. 문의할 때는 <strong>시험 결과 복사</strong>로 오류 코드를 전달하세요. 얼굴 사진이나 영상은 보내지 마세요.</p>
+        <summary>QR이 두 가지예요. 어느 것을 스캔하나요?</summary>
+        <div>
+          <p>첫 번째는 관리자 본인을 위한 인증기 등록용입니다. <strong>스마트폰의 인증 앱</strong>에서 스캔하세요. 두 번째는 한 번만 쓰는 기기 연결용입니다. <strong>태블릿 시험 앱</strong>에서 스캔하세요. 두 QR 모두 출퇴근에는 쓸 수 없습니다.</p>
+          <p>태블릿 연결용 QR은 5분간 유효합니다. 만료되면 Mac에서 새로 발급하세요. 등록 화면, QR, 인증 코드는 다른 사람과 공유하지 마세요. 인증 앱의 6자리 코드는 30초마다 바뀝니다. 재인증할 때는 다음 코드가 나타날 때까지 기다리세요.</p>
         </div>
       </details>
       <details>
-        <summary>사진이나 영상으로 위조 감지를 어떻게 시험하나요?</summary>
-        <div class="answer">
-          <p>먼저 <strong>본인 얼굴 · A</strong>를 선택하고 카메라를 보며 인식 결과를 확인하세요. 다음으로 <strong>시험 조건</strong>에서 인쇄 사진, 휴대전화 사진 또는 재생 영상을 선택하세요. 해당 자료만 카메라에 비춘 상태에서 <strong>인식 시험</strong>을 눌러 결과를 비교하세요.</p>
-          <p>두 명을 구별하는 시험은 <strong>두 번째 참여자 등록</strong>을 눌러 동의한 사람을 B로 등록한 뒤 진행하세요. <strong>시험 종료 및 얼굴 삭제</strong>를 누르거나 다른 앱으로 전환하면 등록한 얼굴 특징이 지워집니다. 얼굴 사진과 특징값은 서버로 전송되지 않습니다.</p>
+        <summary>사번을 확인하거나 얼굴을 등록할 수 없어요.</summary>
+        <div>
+          <p>Mac에서 ‘태블릿 연결됨’과 ‘명부 반영 완료’를 먼저 확인하세요. 태블릿의 관리자 모드에서 ‘얼굴 등록 전 카메라 허용’이 보이면 허용한 뒤 사번으로 직원을 확인하세요.</p>
+          <p>Mac에서 설정한 같은 관리자 ID와 비밀번호를 사용하세요. 스마트폰 인증 앱에서 새 코드가 표시될 때마다 한 번씩만 쓸 수 있습니다. 얼굴 등록을 시작하기 전에 당사자가 동의했는지 확인하세요.</p>
         </div>
       </details>
       <details>
-        <summary>iPad에서도 다운로드할 수 있나요?</summary>
-        <div class="answer"><p>이번 웹 배포에서 제공하는 설치 파일은 Android용 APK입니다. iPad 현장 시험 앱은 기기 설치용 개발 서명과 모델 준비가 남아 있습니다.</p></div>
+        <summary>연결이 끊기거나 기록이 보이지 않아요.</summary>
+        <div>
+          <p>Mac의 관리자 프로그램과 태블릿 시험 앱을 열어 두세요. Mac과 태블릿이 서로 통신할 수 있는 같은 내부망인지 확인하세요. Mac의 Wi-Fi 주소가 바뀌었거나 게스트 Wi-Fi에서 기기 간 통신이 차단되었다면 담당자에게 문의하세요.</p>
+          <p>유효한 명부로 오프라인에서 저장한 기록은 다시 연결되면 자동 전송됩니다. Mac의 <strong>출퇴근 기록</strong>에서 기록 시각과 수신 시각을 확인하세요. 같은 기록을 반복해서 입력하거나 앱을 삭제하지 마세요.</p>
+        </div>
       </details>
       <details>
-        <summary>다운로드 파일 확인하기</summary>
-        <div class="answer"><p>설치 담당자는 APK 파일의 SHA-256 값을 대조할 수 있습니다.</p><dl class="digests"><dt>태블릿 시연판</dt><dd><code>d8ea46d01d176677ee7c8163fd5013575e3e90c85f01c6211cfa4c8d14a3efdd</code></dd><dt>직원 시연판</dt><dd><code>98994faaee54c2b261357a71dc7ba149ddfca4ca82dd2c3a946e4aea848ced98</code></dd><dt>얼굴인식 시험판</dt><dd><code>6b7bf7104f747b201ab11af3ea3f71cecde14325b20014b3f0b059615e92219b</code></dd></dl></div>
+        <summary>얼굴 정보는 어디에 보관되나요?</summary>
+        <div>
+          <p>얼굴 등록과 비교는 공용 태블릿에서 처리합니다. 등록한 얼굴의 특징값은 태블릿 안에 암호화해 보관합니다. 관리자 Mac에는 얼굴 사진이나 특징값이 전달되지 않습니다.</p>
+          <p>시험 종료 또는 동의 철회 시 관리자와 함께 태블릿에서 얼굴 정보를 삭제하고 Mac에서도 동의 상태를 변경하세요. ‘명부 반영 완료’를 확인하세요. 연결 기간은 14일입니다. 만료되기 전에 직접 삭제해 주세요.</p>
+        </div>
+      </details>
+      <details>
+        <summary>다운로드 파일의 SHA-256 확인하기</summary>
+        <div>
+          <dl>
+            <dt>태블릿 시험 APK</dt><dd><code>504150d6e5406c4e8eea989704899e4ae6dfce6642ff398cbfb6af519c804f85</code></dd>
+            <dt>Mac용 관리자 ZIP</dt><dd><code>bae3d2d46bf669e836b5f95de81d74c898de5e5138557ff5ec14ed2417b2fbc3</code></dd>
+          </dl>
+        </div>
       </details>
     </section>
+    <section class="other" aria-labelledby="more-title">
+  <div class="more-head">
+    <h2 id="more-title">기존 시험 앱과 시연판</h2>
+    <a href="./lab.html">0.5-lab 시험 방법과 결과 복사 <span aria-hidden="true">→</span></a>
+  </div>
+  <p>아래 세 앱은 독립 실행용입니다. 관리자 앱과 연결하려면 위의 <strong>0.6-trial</strong>을 설치하세요.</p>
+  <div class="downloads">
+    <a href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.17.2/hypercore-time-face-lab.apk" download="hypercore-time-face-lab.apk">얼굴인식 시험 APK 다운로드 <small>0.5-lab · 82.0 MB</small></a>
+    <a href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.17.2/hypercore-time-kiosk-demo.apk" download="hypercore-time-kiosk-demo.apk">태블릿 시연 APK 다운로드 <small>0.2.0 · 40.4 MB</small></a>
+    <a href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.17.2/hypercore-time-employee-demo.apk" download="hypercore-time-employee-demo.apk">직원 APK 다운로드 <small>0.2.0 · 40.2 MB</small></a>
+  </div>
+</section>
+
   </main>
-  <footer><span>HyperDoctor <span class="footer-slash">/</span> Hypercore Time</span><a href="./open-source-notices.txt">오픈소스 고지</a></footer>
+  <footer class="wrap"><span>HyperDoctor <span aria-hidden="true">/</span> Hypercore Time</span><a href="https://time.hyperdoctor.app/open-source-notices.txt">오픈소스 고지</a></footer>
 </body>
 </html>
