@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#132f3d">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Hypercore Time 0.7 태블릿 설치 전용 페이지입니다. 관리자 웹은 준비 중입니다.">
+  <meta name="description" content="Hypercore Time 공용 태블릿 시험 앱을 설치하고 Windows PC의 관리자 웹에서 직원 등록과 실시간 출퇴근 기록을 확인하세요.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Hypercore Time · 공용 태블릿 웹 연동 시험판 0.7</title>
-  <link rel="canonical" href="https://time.hyperdoctor.app/webtrial.html">
+  <link rel="canonical" href="https://time.hyperdoctor.app/">
   <link rel="icon" href="./brand.png" type="image/png">
   <link rel="stylesheet" href="./trial.css">
   <link rel="stylesheet" href="./webtrial.css">
@@ -18,21 +18,24 @@
   <header>
     <div class="wrap row">
       <a class="brand" href="./" aria-label="Hypercore Time 다운로드 홈"><img width="46" height="46" src="./brand.png" alt="">Hypercore <em>Time</em></a>
-      <nav aria-label="다른 버전"><a href="./">기존 0.6 시험판</a></nav>
+      <nav aria-label="기기별 시험판">
+        <a href="https://time.hyperdoctor.app/" aria-current="page">태블릿 앱</a>
+        <a href="https://time-admin.hyperdoctor.app/">관리자 웹</a>
+      </nav>
     </div>
   </header>
   <main id="content" class="wrap" tabindex="-1">
     <section class="hero" aria-labelledby="title">
       <div class="pitch">
-        <div class="edition"><span>웹 연동 시험판 · 0.7</span> 설치 가능</div>
+        <div class="edition"><span>웹 연동 시험판 · 0.7</span> 연결 후 14일</div>
         <h1 id="title">공용 태블릿 앱</h1>
-        <p><strong>관리자 웹과 중앙 서버는 준비 중입니다.</strong> 지금은 앱을 설치하고 0.7 시작 화면까지만 확인할 수 있습니다. 연결 QR은 웹이 열린 뒤에 발급됩니다.</p>
+        <p>Windows PC의 브라우저에서 가상 직원을 등록하세요. 태블릿에서 얼굴을 등록하고 출퇴근을 시험하면 PC에서 바로 확인할 수 있습니다.</p>
         <div class="buttons">
           <a class="button" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.18.1/hypercore-time-kiosk-webtrial.apk" download="hypercore-time-kiosk-webtrial.apk">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
             태블릿 시험 APK 다운로드
           </a>
-          <a class="quiet" href="#install">설치 도움말 ↓</a>
+          <a class="quiet" href="#join">최초 연결 방법 <span aria-hidden="true">↓</span></a>
         </div>
         <p class="size">Android 8.0 이상 · ARM64 · 전면 카메라 · 114.4 MB</p>
       </div>
@@ -43,7 +46,7 @@
     </section>
     <section aria-labelledby="join-title" id="join">
       <div class="join-head">
-        <h2 id="join-title">웹이 열리면 이렇게 연결하세요</h2>
+        <h2 id="join-title">처음 연결하는 방법</h2>
         <p>PC와 태블릿을 인터넷에 연결하고 휴대폰에 인증 앱을 준비하세요.</p>
       </div>
       <ol class="guide">
@@ -55,7 +58,7 @@
           </div>
           <h3>관리자 계정 만들기</h3>
           <p>PC에서 <strong>지점 코드와 비공개 초대 코드</strong>를 입력하고 ID와 12자 이상 비밀번호를 정하세요. 지점을 확인한 뒤 첫 번째 QR을 <strong>휴대폰 인증 앱</strong>으로 읽고 6자리 코드를 PC에 입력하세요.</p>
-          <a href="#install">지금은 설치만 가능합니다</a>
+          <a href="https://time-admin.hyperdoctor.app/join">초대 코드로 처음 연결하기 <span aria-hidden="true">↗</span></a>
         </li>
         <li>
           <div class="guide-label">
@@ -85,7 +88,7 @@
           <div class="eyebrow">연결 후 확인</div>
           <h2 id="test-title">직원 등록부터 <br>첫 출퇴근까지</h2>
           <p>가상 사번과 가명을 사용하세요. 본인이 시험에 동의한 경우에만 얼굴을 등록하세요. 실제 직원 정보나 급여 자료를 입력하지 마세요.</p>
-          <a href="#join">최초 연결 안내 ↑</a>
+          <a href="https://time-admin.hyperdoctor.app/">관리자 웹 로그인 <span aria-hidden="true">↗</span></a>
         </div>
         <ol class="flow">
           <li><strong>PC · 가상 직원 등록</strong>지점 코드와 관리자 계정, 새 인증 코드로 로그인해 ‘직원 등록’을 누르세요. 가상 사번과 가명, 동의 여부 등 필수 정보를 입력하고 비밀번호와 새 코드로 저장하세요. ‘명부 반영 완료’를 확인하세요.</li>
@@ -106,7 +109,7 @@
       <details>
         <summary>Windows PC에도 설치해야 하나요?</summary>
         <div>
-          <p>웹이 열리면 PC의 Edge 또는 Chrome에서 time-admin.hyperdoctor.app에 접속하세요. 지금 열리는 0.6 Mac 안내 페이지에서는 0.7을 연결할 수 없습니다.</p>
+          <p>PC에서 Edge 또는 Chrome으로 <a href="https://time-admin.hyperdoctor.app/">time-admin.hyperdoctor.app</a>에 접속하세요. 처음이라면 ‘초대 코드로 태블릿 처음 연결하기’를 선택하세요. 별도 프로그램 설치나 같은 Wi-Fi 연결은 필요 없습니다.</p>
           <p>초대는 지점별로 발급합니다. 코드가 없거나 만료됐다면 시험 담당자에게 문의하세요. 연결을 마친 뒤에는 지점 코드와 관리자 ID·비밀번호, 인증 앱의 새 6자리 코드로 로그인합니다.</p>
         </div>
       </details>
@@ -139,7 +142,11 @@
     <section class="other" aria-labelledby="more-title">
       <h2 id="more-title">기존 시험판과 시연 화면</h2>
       <p>아래 버전은 0.7 관리자 웹에 연결되지 않습니다. 기존에 사용 중인 시험을 이어갈 때만 선택하세요.</p>
-      <div class="downloads"><a href="./">기존 0.6 시험판</a><a href="./lab.html">0.5 얼굴인식 시험 앱</a></div>
+      <div class="downloads">
+        <a href="./mac.html">Mac 내부망 시험판 <small>0.6 · Mac ZIP과 태블릿 앱 안내</small></a>
+        <a href="./lab.html">얼굴인식 시험 앱 <small>0.5-lab · 시험 결과 복사</small></a>
+        <a href="./demo.html">관리자 시연판 <small>가상 지점 · 브랜딩과 근태 현황</small></a>
+      </div>
     </section>
   </main>
   <footer class="wrap"><span>HyperDoctor <span aria-hidden="true">/</span> Hypercore Time</span><a href="./open-source-notices.txt">오픈소스 고지</a></footer>
