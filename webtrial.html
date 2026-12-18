@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#132f3d">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Hypercore Time 공용 태블릿 카메라 진단 수정판 0.7.1을 설치하세요. 기존 0.7은 앱 삭제나 재연결 없이 업데이트하세요.">
+  <meta name="description" content="Hypercore Time 공용 태블릿 시험판 0.8.0을 설치하세요. 관리자는 직원의 얼굴을 연속 등록하고 직원은 첫 화면에서 출퇴근을 기록할 수 있습니다.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Hypercore Time · 공용 태블릿 웹 연동 시험판 0.7.1</title>
+  <title>Hypercore Time · 공용 태블릿 웹 연동 시험판 0.8.0</title>
   <link rel="canonical" href="https://time.hyperdoctor.app/">
   <link rel="icon" href="./brand.png" type="image/png">
   <link rel="stylesheet" href="./trial.css">
@@ -27,23 +27,52 @@
   <main id="content" class="wrap" tabindex="-1">
     <section class="hero" aria-labelledby="title">
       <div class="pitch">
-        <div class="edition"><span>웹 연동 시험판 · 0.7.1</span> 연결 후 14일</div>
+        <div class="edition"><span>웹 연동 시험판 · 0.8.0</span> 연결 후 14일</div>
         <h1 id="title">공용 태블릿 앱</h1>
-        <p>카메라 진단 수정판입니다. <strong>0.7 사용자는 앱 삭제나 재연결 없이</strong> 아래 APK를 열고 <strong>‘업데이트’</strong>를 누르세요.</p>
+        <p>한 번의 관리자 인증으로 여러 직원의 얼굴을 등록하세요. 출근과 퇴근은 첫 화면에서 바로 시작합니다.</p>
+        <p class="upgrade">0.7 · 0.7.1 사용자는 새 APK를 열고 <strong>‘업데이트’</strong>를 누르세요.</p>
         <div class="buttons">
-          <a class="button" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.18.2/hypercore-time-kiosk-webtrial.apk" download="hypercore-time-kiosk-webtrial.apk">
+          <a class="button" href="https://github.com/redpain01-dev/hypercore-time-download/releases/download/pilot-2026.12.18.3/hypercore-time-kiosk-webtrial.apk" download="hypercore-time-kiosk-webtrial.apk">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
-            0.7.1 시험 APK 다운로드
+            0.8.0 시험 APK 다운로드
           </a>
           <a class="quiet" href="#join">최초 연결 방법 <span aria-hidden="true">↓</span></a>
         </div>
         <p class="size">Android 8.0 이상 · ARM64 · 전면 카메라 · 114.4 MB</p>
       </div>
       <figure class="screen">
-        <div class="frame"><img src="./tablet.png" width="1260" height="787" alt="출근·퇴근, 휴게 시작·종료 버튼이 있는 공용 태블릿 시연 화면"></div>
-        <figcaption>공용 태블릿 화면 예시 · 가상 지점</figcaption>
+        <div class="frame" aria-hidden="true">
+          <div class="device">
+            <div class="device-bar">
+              <img src="./brand.png" width="26" height="26" alt="">가상 병원
+              <span>관리자 연결됨</span><b>이용 안내</b>
+            </div>
+            <div class="device-body">
+              <div class="lens-panel">
+                <b>05:45</b><div class="lens"></div><span>카메라 꺼짐</span>
+              </div>
+              <div class="actions-panel">
+                <b>무엇을 기록할까요?</b>
+                <div class="actions">
+                  <div><svg viewBox="0 0 24 24"><path d="M13 4h6v16h-6M3 12h11m-5-5 5 5-5 5"/></svg>출근</div>
+                  <div><svg viewBox="0 0 24 24"><path d="M10 4H5v16h5m0-8h11m-5-5 5 5-5 5"/></svg>퇴근</div>
+                  <div><svg viewBox="0 0 24 24"><path d="M3 8h13v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5Zm13 1h2a3 3 0 1 1 0 6h-2M3 4v1m5-1v1m5-1v1"/></svg>휴게 시작</div>
+                  <div><svg viewBox="0 0 24 24"><path d="m7 5 12 7-12 7Z"/></svg>휴게 종료</div>
+                </div>
+              </div>
+            </div>
+            <div class="device-foot">Hypercore Time <span>관리자 모드</span></div>
+          </div>
+        </div>
+        <figcaption>공용 태블릿 첫 화면 예시 · 가상 지점</figcaption>
       </figure>
     </section>
+    <aside class="returning" aria-labelledby="returning-title">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 4.5 9.5 8 11 3.5-1.5 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+      <div><h2 id="returning-title">이미 연결한 지점인가요?</h2>
+      <p>앱을 삭제하거나 새 시험 지점을 만들지 마세요. 기존 지점으로 로그인해 <a href="#test">직원 등록과 출퇴근</a>을 확인하세요.</p></div>
+      <a class="return-login" href="https://time-admin.hyperdoctor.app/">기존 지점 로그인 <span aria-hidden="true">↗</span></a>
+    </aside>
     <section aria-labelledby="join-title" id="join">
       <div class="join-head">
         <h2 id="join-title">처음 연결하는 방법</h2>
@@ -57,7 +86,7 @@
             PC와 휴대폰
           </div>
           <h3>새 시험 지점 만들기</h3>
-          <p>PC에서 <strong>새 시험 지점</strong>을 열고 개인 관리자 ID와 12자 이상 비밀번호를 정하세요. 첫 번째 QR을 <strong>휴대폰 인증 앱</strong>으로 읽고 6자리 코드를 PC에 입력하세요.</p>
+          <p>PC에서 <strong>새 시험 지점</strong>을 열고 개인 관리자 ID와 12자 이상 비밀번호를 정하세요. 첫 번째 QR은 <strong>휴대폰 인증 앱</strong>으로 읽고 6자리 코드를 PC에 입력하세요.</p>
           <a href="https://time-admin.hyperdoctor.app/join">새 시험 지점 만들기 <span aria-hidden="true">↗</span></a>
         </li>
         <li>
@@ -67,7 +96,7 @@
             공용 태블릿
           </div>
           <h3>연결 QR 읽기</h3>
-          <p>아직 연결하지 않은 태블릿에서 <strong>0.7.1 앱 → 태블릿 연결 QR 스캔</strong>을 누르세요. 카메라를 허용한 뒤 PC에 뜨는 두 번째 QR을 <strong>태블릿 앱</strong>으로 5분 안에 읽어 주세요.</p>
+          <p>아직 연결하지 않은 태블릿에서 <strong>0.8.0 앱 → 태블릿 연결 QR 스캔</strong>을 누르세요. 카메라를 허용하고 PC에 뜨는 두 번째 QR을 5분 안에 읽어 주세요.</p>
           <a href="#install">태블릿 설치 도움말 <span aria-hidden="true">↓</span></a>
         </li>
         <li>
@@ -77,7 +106,7 @@
             PC와 태블릿
           </div>
           <h3>연결 승인과 지점 코드 확인</h3>
-          <p>두 화면의 <strong>설치 ID 끝 8자리</strong>가 일치할 때만 PC에서 확인란을 선택하고 <strong>연결 승인</strong>을 누르세요. 로그인할 때 쓸 <strong>자동 발급된 지점 코드</strong>를 기록해 두세요.</p>
+          <p>두 화면의 <strong>설치 ID 끝 8자리</strong>가 일치할 때만 PC에서 확인란을 선택하고 <strong>연결 승인</strong>을 누르세요. <strong>자동 발급된 지점 코드</strong>를 기록하세요. 자주 쓰는 브라우저에서는 지점 코드를 기억할 수 있어요.</p>
           <a href="#test">첫 출퇴근 시험하기 <span aria-hidden="true">↓</span></a>
         </li>
       </ol>
@@ -91,26 +120,28 @@
           <a href="https://time-admin.hyperdoctor.app/">관리자 웹 로그인 <span aria-hidden="true">↗</span></a>
         </div>
         <ol class="flow">
-          <li><strong>PC · 가상 직원 등록</strong>지점 코드와 관리자 계정, 새 인증 코드로 로그인해 ‘직원 등록’을 누르세요. 가상 사번과 가명, 동의 여부 등 필수 정보를 입력하고 비밀번호와 새 코드로 저장하세요. ‘명부 반영 완료’를 확인하세요.</li>
-          <li><strong>태블릿 · 얼굴 등록</strong>‘관리자 연결됨’을 확인하고 ‘안내 확인 · 시험 시작’을 누르세요. ‘관리자 모드 → 사번으로 직원 확인’에서 사번과 관리자 인증 정보를 입력하세요. 본인과 동의를 확인한 뒤 ‘7단계 얼굴 등록 시작’을 누르세요.</li>
-          <li><strong>두 기기 · 실시간 반영 확인</strong>PC에서 ‘출퇴근 기록’을 열고 태블릿에서 ‘출근 → 얼굴 확인 시작’을 누르세요. 새로고침 없이 같은 사번의 출근 기록이 한 건 뜨는지 확인하세요. 퇴근도 같은 방법으로 시험하세요.</li>
+          <li><strong>PC에서 가상 직원 등록</strong>관리자 웹의 ‘직원 등록’에서 가상 사번과 가명, 부서와 동의 여부를 저장하세요. ‘명부 반영 완료’를 확인하세요.</li>
+          <li><strong>태블릿에서 관리자 인증</strong>‘관리자 연결됨’을 확인한 뒤 ‘안내 확인 · 시험 시작’을 누르세요. ‘관리자 모드 → 연속 얼굴 등록’을 열고 관리자 ID, 비밀번호와 새 인증번호로 한 번 인증하세요.</li>
+          <li><strong>직원마다 사번과 동의 확인</strong>‘사번으로 직원 확인’에서 본인과 동의를 확인하고 ‘7단계 얼굴 등록 시작’을 누르세요. 등록 완료 후 ‘다음 직원 등록’을 선택하세요. 자리를 비울 때는 ‘등록 종료 · 잠금’을 누르세요.</li>
+          <li><strong>태블릿 첫 화면에서 얼굴 인증</strong>‘출근’을 누르고 시계 아래 전면 카메라에 얼굴을 맞추세요. ‘출근 기록 완료’와 시각을 확인하세요. 퇴근도 같은 방법으로 기록합니다.</li>
+          <li><strong>PC에서 출퇴근 기록 확인</strong>관리자 웹의 ‘출퇴근 기록’을 열어 같은 사번에 출근과 퇴근이 각각 한 건씩 반영되는지 확인하세요.</li>
         </ol>
       </div>
     </section>
     <section id="help" aria-labelledby="help-title">
       <h2 id="help-title">설치와 연결 도움말</h2>
       <details id="install" open>
-        <summary>레노버 태블릿에서 0.7.1로 업데이트하거나 처음 설치하려면?</summary>
+        <summary>레노버 태블릿에서 0.8.0으로 업데이트하거나 처음 설치하려면?</summary>
         <div>
-          <p>상단의 <a href="#title">0.7.1 시험 APK 다운로드</a>를 누르고 다운로드 알림에서 방금 받은 <bdi>hypercore-time-kiosk-webtrial.apk</bdi>를 여세요. 이전 파일과 이름이 같습니다.</p>
-          <p><strong>0.7을 사용 중이라면</strong> ‘업데이트 → 열기’를 선택하세요. 이미 연결된 태블릿에서는 새 시험 지점을 만들거나 QR을 다시 읽지 마세요. 업데이트가 막히면 기존 앱과 데이터를 지우지 말고 기기 관리자에게 문의하세요.</p>
+          <p>상단의 <a href="#title">0.8.0 시험 APK 다운로드</a>를 누르고 다운로드 알림에서 방금 받은 <bdi>hypercore-time-kiosk-webtrial.apk</bdi>를 여세요. 이전 파일과 이름이 같습니다.</p>
+          <p><strong>0.7 또는 0.7.1을 사용 중이라면</strong> ‘업데이트 → 열기’를 선택하세요. 이미 연결된 태블릿에서는 새 시험 지점을 만들거나 QR을 다시 읽지 마세요. 업데이트가 막히면 기존 앱과 데이터를 지우지 말고 기기 관리자에게 문의하세요.</p>
           <p><strong>처음 설치한다면</strong> ‘설치 → 열기’를 누른 뒤 위의 최초 연결 방법을 따르세요. 모델 3개가 포함되어 있습니다. 0.6 앱은 별도로 설치되며 명부·얼굴·미전송 기록은 자동으로 옮겨지지 않습니다.</p>
         </div>
       </details>
       <details>
         <summary>Windows PC에도 설치해야 하나요?</summary>
         <div>
-          <p>PC에서 Edge 또는 Chrome으로 <a href="https://time-admin.hyperdoctor.app/join">새 시험 지점 만들기</a>를 여세요. 별도 프로그램 설치나 같은 Wi-Fi 연결은 필요 없습니다. 새 시험 지점에는 가상 직원만 등록하세요.</p>
+          <p>PC에서 Edge 또는 Chrome으로 관리자 웹을 여세요. 별도 프로그램 설치나 같은 Wi-Fi 연결은 필요 없습니다. 처음 연결할 때만 ‘새 시험 지점’을 선택하세요.</p>
           <p>기존 지점의 비공개 초대 코드를 받았다면 ‘초대 코드가 있어요’를 선택하고 지점 코드와 초대 코드를 입력하세요.</p>
         </div>
       </details>
@@ -121,10 +152,31 @@
         </div>
       </details>
       <details>
+        <summary>태블릿에서도 관리자 웹에 간편 로그인할 수 있나요?</summary>
+        <div>
+          <p>PC에서는 기존 지점 로그인을 누르세요. 연결된 태블릿에서는 ‘관리자 모드 → 관리자 웹 열기’를 누르면 브라우저가 열립니다. 사용한 뒤에는 반드시 로그아웃하세요.</p>
+          <p>처음에는 기존 비밀번호와 휴대폰 인증 앱의 새 코드로 로그인하세요. 설정에서 기본 방식을 유지하거나, 관리자가 사용하는 브라우저에 4자리 간편 로그인을 등록하세요. 기기 등록이나 초기화에는 비밀번호와 다음 인증 코드가 필요합니다. 간편 번호를 출퇴근에 사용할 수는 없습니다.</p>
+        </div>
+      </details>
+      <details>
+        <summary>노무사에게 전달할 기록은 어디에 있나요?</summary>
+        <div>
+          <p>관리자 웹에서 ‘출퇴근 기록 → 월별 보고서’를 열고 월을 선택하세요. 미전송 건이 없는지 먼저 확인하고, 검토가 필요한 날짜를 살펴본 뒤 Excel로 저장하거나 인쇄하세요.</p>
+          <p>지점에 도착한 시험 기록으로 만든 검토용 초안입니다. 체류와 기록된 휴게를 표시하며 법정 연장·야간·휴일근로와 수당은 계산하지 않습니다.</p>
+        </div>
+      </details>
+      <details>
         <summary>첫 번째 QR과 두 번째 QR은 어떻게 다른가요?</summary>
         <div>
-          <p>첫 번째 QR은 관리자 휴대폰의 인증 앱 등록용입니다. 인증 앱의 6자리 코드는 30초마다 바뀝니다. 한 번 쓴 코드는 재사용할 수 없으니 다음 코드를 기다려 주세요.</p>
+          <p>첫 번째 QR은 관리자 휴대폰의 인증 앱 등록용입니다. 예를 들어 Google OTP 앱에서는 ‘＋ → QR 코드 스캔’으로 읽고 Hypercore Time에 표시되는 번호를 입력하세요. 인증 앱의 6자리 코드는 30초마다 바뀝니다. 한 번 쓴 코드는 재사용할 수 없으니 다음 코드를 기다려 주세요.</p>
           <p>두 번째 QR은 태블릿 최초 연결용이며 5분간 한 번만 사용할 수 있습니다. 출퇴근 인증에는 두 QR을 모두 사용할 수 없습니다. 초대 코드, QR, 비밀번호, 인증 코드를 촬영하거나 공유하지 마세요.</p>
+        </div>
+      </details>
+      <details>
+        <summary>연속 얼굴 등록은 언제 잠기나요?</summary>
+        <div>
+          <p>등록 가능한 직원을 15분 동안 조회하지 않거나 관리자 인증 후 1시간이 지나면 잠깁니다. 화면을 닫거나 앱을 벗어날 때, 직원 명부가 바뀔 때도 관리자 인증을 다시 진행하세요.</p>
+          <p>이미 등록했거나 동의하지 않은 직원은 등록을 건너뛰세요. 기존 얼굴 정보 삭제와 일회용 QR 승인은 각각 관리자 재인증이 필요합니다.</p>
         </div>
       </details>
       <details>
@@ -142,13 +194,13 @@
         </div>
       </details>
       <details>
-        <summary>0.7.1 태블릿 APK의 SHA-256 확인하기</summary>
-        <div><code>172d99374f70a46545087c9bd1b99cf88dae521d94939fbf961feb3f0e38eb1e</code></div>
+        <summary>0.8.0 태블릿 APK의 SHA-256 확인하기</summary>
+        <div><code>287d00f9b253cdb13ff9856bf3459083ce0fcf8b718b0c84cfb89f30297aead3</code></div>
       </details>
     </section>
     <section class="other" aria-labelledby="more-title">
       <h2 id="more-title">기존 시험판과 시연 화면</h2>
-      <p>아래 버전은 0.7 관리자 웹에 연결되지 않습니다. 기존에 사용 중인 시험을 이어갈 때만 선택하세요.</p>
+      <p>아래 버전은 현재 관리자 웹에 연결되지 않습니다. 기존에 사용 중인 시험을 이어갈 때만 선택하세요.</p>
       <div class="downloads">
         <a href="./mac.html">Mac 내부망 시험판 <small>0.6 · Mac ZIP과 태블릿 앱 안내</small></a>
         <a href="./lab.html">얼굴인식 시험 앱 <small>0.5-lab · 시험 결과 복사</small></a>
